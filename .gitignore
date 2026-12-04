@@ -1,0 +1,12 @@
+# Editor settings (can contain local paths)
+.idea/
+.vscode/
+
+# Personal notes that are not part of the site
+git.txt
+New Text Document.txt
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+.vercel
